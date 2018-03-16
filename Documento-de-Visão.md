@@ -1,15 +1,30 @@
-# 1.	Introduction
-This introduction provides an overview of the entire vision document. It includes the purpose, scope, definitions, acronyms, abbreviations, references, and an overview of the full document.
-## 1.1	Purpose:
-State the purpose of this vision document.
-## 1.2    Scope:
-Briefly describe the scope of this vision document, including which programs, projects, applications, and business processes the document is associated with. Include anything else that this document affects or influences.
-## 1.3	Definitions, acronyms and abbreviations:
-Define all terms, acronyms, and abbreviations that are required to interpret the vision correctly. This information might be provided by reference to the project glossary, which can be developed online in the Rational Requirements Composer repository.
-## 1.4	References:
+
+### Histórico de Revisões
+| Data | Versão | Descrição | Autor |
+|  :-: |   :-:  |    :-:    |  :-:  |
+|14/03/2018| 0.1 | Criação do Documento| Filipe Toyoshima|
+|16/03/2018| 0.1.1 | Inseridas seções 1.1, 1.2, 1.3 e 1.5 da Introdução | Eduardo Lima, Lucas Vitor|
+
+# 1.	Introdução
+
+## 1.1 Propósito:
+O presente documento tem por objetivo especificar de maneira geral as características da aplicação DepuTinder 2.0.
+## 1.2    Escopo:
+O projeto tem como objetivo estabelecer um ranking eleitoral por meio de uma base de dados cruzada de informações sobre os políticos brasileiros, além de um serviço que compara as tendências políticas do usuário por meio de questionamentos acerca da aprovação de projetos de lei, que o aponta um político que apresenta a maior compatibilidade com o mesmo.
+
+Esta classificação será feita baseada em indicadores de confiabilidade, assiduidade, participção em votações, número de pautas aprovadas, gasto total da união com o político, entre outros dados coletados a partir da base de dados do Governo. 
+
+## 1.3	Definição, acrônimos e abreviações:
+|Abreviação|Definição|
+|-:|:-|
+| MDS |Métodos de Desenvolvimento de Software |
+| EPS |Engenharia de Produto de Software|
+## 1.4	Referências:
 List all documents that the vision document refers to. Identify each document by title, report number (if applicable), date, and publishing organization. Specify the sources from which readers can obtain the references; the sources are ideally available in Rational Requirements Composer or in other online repositories. This information might be provided by reference to an appendix or to another document.
-## 1.5	Overview:
-Describe the vision-document contents and explain how the document is organized.
+## 1.5	Visão Geral:
+Este documento descreve detalhes sobre a aplicação DepuTinder 2.0, esclarecendo suas principais características e problemas que levaram a criação dessa solução em software.
+Assim este documento elucida a forma como a aplicação proposta faz frente ao problema, ao mercado e ao cliente, descreve de forma detalhada como ocorre a participação dos envolvidos no projeto e fornece uma visão geral do produto, atavés da descrição dos requisitos, das restrições e dos recursos do produto.
+
 # 2.	Positioning
 ## 2.1	Business opportunity:
 Briefly describe the business opportunity being addressed by this project.
